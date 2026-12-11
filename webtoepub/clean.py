@@ -64,9 +64,9 @@ NAV_PATTERNS = [
 ]
 
 # Structural headings that carry no title of their own: "CHAPTER ONE",
-# "Section two", "Message 12".
+# "Section two", "Sub-section one", "Message 12".
 GENERIC_HEADING = re.compile(
-    r"^(?:chapter|section|message)\s+(?:[ivxlcdm]+|[a-z]+|\d+)$", re.I
+    r"^(?:chapter|sub-?section|section|message)\s+(?:[ivxlcdm]+|[a-z]+|\d+)$", re.I
 )
 
 _HAS_WORD_CHAR = re.compile(r"\w")

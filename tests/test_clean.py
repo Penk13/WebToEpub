@@ -149,7 +149,25 @@ def test_loose_br_separated_lines_are_kept():
     assert extract_blocks(soup(html)) == [
         Block("h", "The detailed outline", 2),
         Block("p", "I. The Things Which You Have Seen"),
-        Block("p", "A. Introduction \u2014 vv. 1-3"),
-        Block("p", "B. Greeting and Blessing \u2014 vv. 4-5"),
+        Block("p", "A. Introduction — vv. 1-3"),
+        Block("p", "B. Greeting and Blessing — vv. 4-5"),
         Block("p", "Chapter Two"),
     ]
+
+
+def test_cwwn_subsection_heading_becomes_kicker():
+    from webtoepub.model import PageRef
+    from webtoepub.sources.cwwn import Cwwn
+
+    src = Cwwn("page")
+    ch = src.finish(
+        PageRef(3, "u"),
+        [
+            Block("h", "Sub-section one", 1),
+            Block("h", "Ephesus — the post-apostolic church (2:1-7)", 1),
+            Block("p", "Body."),
+        ],
+    )
+    assert ch.title == "Ephesus — the post-apostolic church (2:1-7)"
+    assert ch.kicker == "Sub-section one"
+    assert [b.text for b in ch.blocks] == ["Body."]
