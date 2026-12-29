@@ -1,10 +1,10 @@
 # Kindle Library Inventory (MYCD)
-Updated: 2026-12-29 (CWWN 1.06 added; prior full snapshot: 2026-11-24T02:00:12.289Z)
+Updated: 2026-12-29 (CWWN 1.07 added; prior full snapshot: 2026-11-24T02:00:12.289Z)
 
 ## Summary
 
-- Total docs tracked in this inventory: **457** (live MYCD shows **475** docs / **13** collections; 18 docs in 3 collections added outside this inventory since 2026-11-24)
-- Project docs in a collection: **453**
+- Total docs tracked in this inventory: **491** (live MYCD shows **509** docs / **14** collections; 18 docs in 3 collections added outside this inventory since 2026-11-24)
+- Project docs in a collection: **487**
 - Unassigned: **4** (personal books only)
 - Marked read: **161**
 
@@ -13,6 +13,7 @@ Updated: 2026-12-29 (CWWN 1.06 added; prior full snapshot: 2026-11-24T02:00:12.2
 | CWWN (1.01) - The Christian Life and Warfare | 23 |
 | CWWN (1.02) - The Word of the Cross | 11 |
 | CWWN (1.06) - The Christian (4) | 23 |
+| CWWN (1.07) - The Christian (5) | 34 |
 | CWWN (1.12) - The Spiritual Man (1) | 15 |
 | CWWN (1.13) - The Spiritual Man (2) | 16 |
 | CWWN (1.14) - The Spiritual Man (3) | 12 |
@@ -88,6 +89,43 @@ Ghost rows: none. All 9 collections were deleted and re-created on 2026-11-22, t
 - 021-Talks-on-faith
 - 022-Bribing-the-conscience
 - 023-The-condescension-of-the-Lord-Jesus
+
+## CWWN (1.07) - The Christian (5) (34 docs)
+
+- 001-Stories
+- 002-The-signs-of-the-times-1
+- 003-The-signs-of-the-times-2
+- 004-The-signs-of-the-times-3
+- 005-The-signs-of-the-times-4
+- 006-The-signs-of-the-times-5
+- 007-The-signs-of-the-times-6
+- 008-The-signs-of-the-times-7
+- 009-The-signs-of-the-times-8
+- 010-The-signs-of-the-times-9
+- 011-The-signs-of-the-times-10
+- 012-Question-and-answer-box-1
+- 013-Question-and-answer-box-2
+- 014-Question-and-answer-box-3
+- 015-Question-and-answer-box-4
+- 016-Question-and-answer-box-5
+- 017-Question-and-answer-box-6
+- 018-Question-and-answer-box-7
+- 019-Question-and-answer-box-8
+- 020-Question-and-answer-box-9
+- 021-Question-and-answer-box-10
+- 022-Twelve-baskets-full-1
+- 023-Twelve-baskets-full-2
+- 024-Twelve-baskets-full-3
+- 025-Twelve-baskets-full-4
+- 026-Twelve-baskets-full-5
+- 027-Notes-from-my-Bible-1
+- 028-Notes-from-my-Bible-2
+- 029-Notes-from-my-Bible-3
+- 030-Notes-from-my-Bible-4
+- 031-Fillers
+- 032-Editorials-and-announcements
+- 033-Book-reviews
+- 034-A-list-of-the-table-of-contents-for-the-Christian
 
 ## CWWN (1.12) - The Spiritual Man (1) (15 docs)
 
