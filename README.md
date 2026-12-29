@@ -100,6 +100,7 @@ python -m pytest
 | `cwwn-set-1-vol-03/` | CWWN (1.03) - The Christian (1) (built with `--titles page`) | 9 |
 | `cwwn-set-1-vol-04/` | CWWN (1.04) - The Christian (2) (built with `--titles page`) | 5 |
 | `cwwn-set-1-vol-05/` | CWWN (1.05) - The Christian (3) | 4 |
+| `cwwn-set-1-vol-06/` | CWWN (1.06) - The Christian (4) | 23 |
 | `cwwn-set-1-vol-12/` – `cwwn-set-1-vol-14/` | CWWN (1.12–1.14) - The Spiritual Man (1)–(3) | 15 / 16 / 12 |
 
 ## Copyright
