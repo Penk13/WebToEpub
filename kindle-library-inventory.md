@@ -1,10 +1,10 @@
 # Kindle Library Inventory (MYCD)
-Updated: 2026-12-29 (CWWN 1.07 added; prior full snapshot: 2026-11-24T02:00:12.289Z)
+Updated: 2026-12-29 (CWWN 1.08 added; prior full snapshot: 2026-11-24T02:00:12.289Z)
 
 ## Summary
 
-- Total docs tracked in this inventory: **491** (live MYCD shows **509** docs / **14** collections; 18 docs in 3 collections added outside this inventory since 2026-11-24)
-- Project docs in a collection: **487**
+- Total docs tracked in this inventory: **531** (live MYCD shows **549** docs / **15** collections; 18 docs in 3 collections added outside this inventory since 2026-11-24)
+- Project docs in a collection: **527**
 - Unassigned: **4** (personal books only)
 - Marked read: **161**
 
@@ -14,6 +14,7 @@ Updated: 2026-12-29 (CWWN 1.07 added; prior full snapshot: 2026-11-24T02:00:12.2
 | CWWN (1.02) - The Word of the Cross | 11 |
 | CWWN (1.06) - The Christian (4) | 23 |
 | CWWN (1.07) - The Christian (5) | 34 |
+| CWWN (1.08) - The Present Testimony (1) | 40 |
 | CWWN (1.12) - The Spiritual Man (1) | 15 |
 | CWWN (1.13) - The Spiritual Man (2) | 16 |
 | CWWN (1.14) - The Spiritual Man (3) | 12 |
@@ -126,6 +127,49 @@ Ghost rows: none. All 9 collections were deleted and re-created on 2026-11-22, t
 - 032-Editorials-and-announcements
 - 033-Book-reviews
 - 034-A-list-of-the-table-of-contents-for-the-Christian
+
+## CWWN (1.08) - The Present Testimony (1) (40 docs)
+
+- 001-A-word-of-explanation
+- 002-An-open-letter
+- 003-What-is-prayer
+- 004-The-end-of-the-age-and-the-kingdom
+- 005-The-dawn-of-revival
+- 006-Mans-first-sin
+- 007-An-open-letter
+- 008-Knowing-the-self
+- 009-An-open-letter
+- 010-Faith
+- 011-An-open-letter
+- 012-Sin-and-the-body
+- 013-This-issue-of-The-Present-Testimony
+- 014-The-presenting-of-the-body
+- 015-Additional-word-to-the-article-The-Faith-of-Abraham
+- 016-A-letter-on-behalf-of-the-editor
+- 017-A-letter-on-behalf-of-the-editor
+- 018-A-letter-on-behalf-of-the-editor
+- 019-A-letter-on-behalf-of-the-editor
+- 020-A-personal-letter
+- 021-Galatians-5-24
+- 022-An-open-letter
+- 023-Spiritual-or-mental
+- 024-One-died-for-all-therefore-all-died
+- 025-The-war-between-the-new-and-the-old
+- 026-A-personal-letter
+- 027-The-extent-of-the-believers-salvation
+- 028-Resurrection-and-regeneration
+- 029-The-bride-of-Christ
+- 030-A-letter-on-behalf-of-the-editor
+- 031-The-overcoming-life
+- 032-The-foremost-condition-in-the-spiritual-life
+- 033-A-letter-on-behalf-of-the-editor
+- 034-Two-sides-of-a-most-glorious-truth
+- 035-The-surrender-of-the-will
+- 036-A-letter-on-behalf-of-the-editor
+- 037-Gods-masterpiece
+- 038-The-conscience-of-the-believers
+- 039-Circumcision
+- 040-Philippians-3-3
 
 ## CWWN (1.12) - The Spiritual Man (1) (15 docs)
 

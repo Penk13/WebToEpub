@@ -102,6 +102,7 @@ python -m pytest
 | `cwwn-set-1-vol-05/` | CWWN (1.05) - The Christian (3) | 4 |
 | `cwwn-set-1-vol-06/` | CWWN (1.06) - The Christian (4) | 23 |
 | `cwwn-set-1-vol-07/` | CWWN (1.07) - The Christian (5) | 34 |
+| `cwwn-set-1-vol-08/` | CWWN (1.08) - The Present Testimony (1) | 40 |
 | `cwwn-set-1-vol-12/` – `cwwn-set-1-vol-14/` | CWWN (1.12–1.14) - The Spiritual Man (1)–(3) | 15 / 16 / 12 |
 
 ## Copyright
